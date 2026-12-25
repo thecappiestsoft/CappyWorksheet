@@ -1,5 +1,7 @@
 # CappyWorksheet – karty pracy z listy słów
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyWorksheet na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyworksheet/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyWorksheet/**
 
 Narzędzie dla nauczyciela. Wpisujesz słowa i ich wyjaśnienia albo tłumaczenia, a program układa z nich całą kartę pracy: na papier i online.
