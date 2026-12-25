@@ -1,4 +1,4 @@
-/* KapiWorksheet – rysowanie karty i klucza (papier): te same dane dają tę samą kartę */
+/* CappyWorksheet – rysowanie karty i klucza (papier): te same dane dają tę samą kartę */
 (function () {
   'use strict';
   const { h, s: S } = KT, W = KW, INK = '#111', MA = { futro: 0, czapka: 'mandarynka' }; const A = window.ARK = {};

@@ -1,4 +1,4 @@
-/* KapiWorksheet – karta online dla ucznia: wszystko z adresu, nic nie jest zapisywane ani wysyłane */
+/* CappyWorksheet – karta online dla ucznia: wszystko z adresu, nic nie jest zapisywane ani wysyłane */
 (function () {
   'use strict';
   const { h, L, guz, iguz, ik, s: S } = KT, W = KW, A = ARK; const U = window.UCZ = {};

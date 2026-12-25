@@ -1,4 +1,4 @@
-/* Generator kodów QR (z KapiRoom i CappyCad, CappySoft.pl, MIT) */
+/* Generator kodów QR (z CappyRoom i CappyCad, CappySoft.pl, MIT) */
 const QR = (() => {
 const ECL = { L: 0, M: 1, Q: 2, H: 3 };
 const FORMAT_BITS = { L: 1, M: 0, Q: 3, H: 2 };
